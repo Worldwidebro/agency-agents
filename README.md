@@ -1092,3 +1092,16 @@ This repository is a proposed provider in the Worldwidebro ecosystem. Confirm th
 - **Evidence:** Record source, revision, operating status and validated results in [[companybrain]]. Use [[SSOT]] for canonical authority and [[IzaOs]] for approved execution.
 
 [Repository service candidates](https://github.com/Worldwidebro/SSOT/blob/main/registries/repository-service-candidates.json) · [Identity](https://github.com/Worldwidebro/IDCrosslink) · [Connections](https://github.com/Worldwidebro/connections) · [Maps](https://github.com/Worldwidebro/maps) · [CompanyBrain](https://github.com/Worldwidebro/companybrain)
+
+
+## Portfolio handoffs
+
+GitHub repository ID `1288657200`.
+
+**Proposed review**. Use a synthetic work ID for this exchange.
+
+- Request — synthetic work order for Client-service agent workforce.
+- Return — execution plan for Client-service agent workforce.
+- Check — Replay the request and verify one matching receipt before registering a dependency. No live integration is implied.
+
+**Naming review.** Keep `agency-agents` as the current reference.
